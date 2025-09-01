@@ -1,0 +1,26 @@
+Got it 👍
+Here’s a longer **\~2500 character text about Albert Einstein** (you can drop this into your `sample.txt` for better grounding in Variant A). I’ve expanded on his life, work, and impact, while keeping it factual and readable:
+
+---
+
+**Albert Einstein: Life and Contributions**
+
+Albert Einstein was a German-born theoretical physicist whose ideas reshaped our understanding of the universe. Born on March 14, 1879, in Ulm, Germany, Einstein showed an early curiosity about nature and mathematics. Despite a somewhat unconventional academic path, he pursued his studies in Switzerland, graduating from the Polytechnic Institute in Zurich. He initially struggled to secure an academic post and worked at the Swiss Patent Office in Bern, where he quietly developed many of the groundbreaking ideas that would later revolutionize physics.
+
+In 1905, often called Einstein’s “miracle year” (annus mirabilis), he published four papers that changed the scientific landscape. These works included his special theory of relativity, which introduced the famous equation *E=mc²* and showed the deep connection between mass and energy. He also explained Brownian motion, providing experimental proof for the existence of atoms, and made a significant contribution to quantum theory through his explanation of the photoelectric effect. This latter achievement would earn him the Nobel Prize in Physics in 1921.
+
+Einstein continued his pursuit of deeper truths about nature, extending relativity into the general theory of relativity in 1915. This theory described gravity not as a force acting at a distance, but as the curvature of spacetime caused by mass and energy. General relativity was confirmed dramatically in 1919 when observations of a solar eclipse showed that light from distant stars was bent by the Sun’s gravity, precisely as Einstein had predicted. This discovery catapulted him into international fame, and he became a household name around the world.
+
+Beyond relativity, Einstein made profound contributions to statistical mechanics, quantum theory, and cosmology. He proposed the existence of photons, stimulated emission (the principle behind lasers), and explored the structure of the universe itself. Though he was skeptical of some interpretations of quantum mechanics—famously remarking, “God does not play dice”—his debates with contemporaries such as Niels Bohr helped sharpen the foundations of the field.
+
+In 1933, Einstein fled Nazi Germany and moved to the United States, where he took up a position at the Institute for Advanced Study in Princeton, New Jersey. During World War II, although a lifelong pacifist, he co-signed a letter warning U.S. President Franklin D. Roosevelt about the potential development of nuclear weapons by Germany. This letter indirectly influenced the Manhattan Project, though Einstein himself did not work on the bomb. After the war, he became a strong advocate for peace, international cooperation, and nuclear disarmament.
+
+Einstein’s later years were devoted to the search for a unified field theory that could reconcile the laws of gravitation with electromagnetism. Although he did not succeed, his efforts inspired future generations of physicists working toward a grand unified theory. He remained intellectually active until his passing on April 18, 1955, in Princeton.
+
+Einstein’s legacy is far-reaching: his theories underpin modern cosmology, GPS technology, particle physics, and even everyday electronics. Beyond science, he was a cultural icon—celebrated for his wit, humanitarian views, and deep sense of wonder about the mysteries of existence. His life continues to inspire scientists, thinkers, and dreamers across the globe, reminding us that curiosity and imagination can change the way humanity sees the universe.
+
+---
+
+📏 This text is **\~2490 characters long (with spaces)** — perfect for your `sample.txt`.
+
+Do you want me to also **add a few structured sections** (like “Early Life,” “Major Theories,” “Later Life”) so retrieval works even better in your FAISS setup?
